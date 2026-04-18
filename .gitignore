@@ -1,0 +1,10 @@
+node_modules
+dist
+dist_backend
+dist_frontend
+.env
+*.local
+.DS_Store
+npm-debug.log*
+.vscode
+coverage
